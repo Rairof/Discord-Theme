@@ -2190,8 +2190,6 @@
     "SEMANTIC_WHITE": "#ffffff"
   },
   "background": {
-    "blur": 0.1,
-    "url": "https://i.imgur.com/Kfk07Ux.jpeg",
-    "opacity": 0
+    "url": "https://i.imgur.com/Kfk07Ux.jpeg"
   }
 }
