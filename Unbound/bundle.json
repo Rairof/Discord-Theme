@@ -2189,7 +2189,9 @@
     "SEMANTIC_VOICE_VIDEO_VIDEO_TILE_BLUR_FALLBACK": "#1e1f227a",
     "SEMANTIC_WHITE": "#ffffff"
   },
-  "background": {
-    "url": "https://i.imgur.com/Kfk07Ux.jpeg"
-  }
+	"background": {
+		"url": "https://i.imgur.com/Kfk07Ux.jpeg",
+		"blur": 0.1,
+		"opacity": 0
+	}
 }
