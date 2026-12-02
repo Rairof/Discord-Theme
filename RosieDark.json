@@ -219,6 +219,9 @@
         "TEXT_NORMAL": [
             "#FFFFFF"
         ],
+        "TEXT_DEFAULT": [
+            "#FFFFFF"
+        ],
         "TEXT_PRIMARY": [
             "#FFFFFF"
         ],
